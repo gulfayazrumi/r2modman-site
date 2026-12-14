@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>R2ModMan Troubleshooting — Fix Mods Not Loading</title>
+  <meta name="description" content="Troubleshoot R2ModMan launch, mod loading, Steam directory, BepInEx and administrator permission problems.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://r2modman.com/troubleshooting.html">
+  <link rel="icon" href="assets/images/Logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html"><img src="assets/images/Logo.png" alt="" width="34" height="34"> R2ModMan <span>by the community</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">Menu</button>
+      <ul class="nav-links" id="primary-navigation">
+        <li><a href="index.html">Overview</a></li><li><a href="download.html">Download</a></li>
+        <li><a href="troubleshooting.html" aria-current="page">Troubleshooting</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a class="button small" href="download.html">Get R2ModMan <span class="arrow">↗</span></a></li>
+      </ul>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-shell">
+        <span class="kicker">Support guide</span>
+        <h1>Get your modded game running.</h1>
+        <p>Work through these checks in order. They cover the most common launch, directory and mod-loading problems.</p>
+      </div>
+    </section>
+    <article class="content-page">
+      <h2>1. Start the game through R2ModMan</h2>
+      <p>Use <strong>Start modded</strong> inside R2ModMan. Launching the game directly through Steam normally starts the unmodded game.</p>
+
+      <h2>2. The game does not launch</h2>
+      <h3>Check the Steam directory</h3>
+      <p>For Steam games, R2ModMan needs the Steam directory—not the game executable directory. The default Windows location is usually <code>C:\Program Files (x86)\Steam</code>.</p>
+      <p>If the game is installed outside Steam, set the game directory to the correct executable or game folder in R2ModMan settings.</p>
+      <h3>Check antivirus protection</h3>
+      <p>If antivirus software blocks R2ModMan, add an exception for the app executable. Do not disable antivirus protection globally.</p>
+
+      <h2>3. A black screen appears</h2>
+      <ol>
+        <li>Select the profile producing the problem.</li>
+        <li>Open <strong>Settings → Debugging → Run preloader fix</strong>.</li>
+        <li>Wait for Steam validation to finish, then try launching again.</li>
+      </ol>
+
+      <h2>4. The game starts but mods do not load</h2>
+      <h3>Steam games</h3>
+      <ol>
+        <li>In Steam, right-click the game and choose <strong>Manage → Browse local files</strong>.</li>
+        <li>Note the folder path shown by Steam.</li>
+        <li>In R2ModMan, open <strong>Settings → Locations → Change game directory</strong>.</li>
+        <li>Choose the same directory shown by Steam. A folder-selection dialog may not display files; matching the path is what matters.</li>
+        <li>Try <strong>Start modded</strong> again.</li>
+      </ol>
+      <h3>Check launch arguments</h3>
+      <p>Right-click the game in Steam, open <strong>Properties</strong>, and make sure the launch argument field is empty.</p>
+
+      <h2>5. Rebuild a corrupted BepInEx install</h2>
+      <ol>
+        <li>Open Settings and disable the download cache.</li>
+        <li>Export the current profile as a code.</li>
+        <li>If the export code is unavailable, the BepInEx installation may be damaged. Continue to the reset steps below.</li>
+        <li>Change to a new profile and import the saved code.</li>
+        <li>Start the game through R2ModMan.</li>
+        <li>Re-enable the download cache after the profile works.</li>
+      </ol>
+
+      <h2>6. Try administrator mode</h2>
+      <p>Run R2ModMan as administrator only when a folder is not writable with normal permissions. If this fixes the issue, moving the game to a writable location is a better permanent solution.</p>
+
+      <h2>7. Restart the computer</h2>
+      <p>A restart can clear locked files, stale processes and incomplete updates. It is a useful final check before changing a working configuration.</p>
+
+      <h2>Still stuck?</h2>
+      <p>Send the exact game, operating system, R2ModMan version and error message through the <a href="contact.html">contact page</a>. Include the steps you already tried.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-top">
+        <div class="footer-about"><a class="brand" href="index.html"><img src="assets/images/Logo.png" alt="" width="34" height="34"> R2ModMan</a><p>A community-built mod manager for supported games.</p></div>
+        <div class="footer-links"><h3>Explore</h3><ul><li><a href="index.html">Overview</a></li><li><a href="download.html">Download</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-links"><h3>Legal</h3><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="disclaimer.html">Disclaimer</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 R2ModMan. Independent community project.</span><span>R2ModMan is not affiliated with game publishers.</span></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

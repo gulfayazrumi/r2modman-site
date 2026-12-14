@@ -1,0 +1,6 @@
+# Large application binaries are served from GitHub Releases.
+Dont upload/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
